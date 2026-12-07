@@ -17,6 +17,15 @@ class IconView(context: Context, val icon: Icon, var color: Int) : View(context)
         strokeJoin = Paint.Join.ROUND
     }
 
+    override fun onMeasure(widthMeasureSpec: Int, heightMeasureSpec: Int) {
+        // Without this a wrap_content icon would take all the space it is offered.
+        val natural = (24 * resources.displayMetrics.density).toInt()
+        setMeasuredDimension(
+            resolveSize(maxOf(natural, suggestedMinimumWidth), widthMeasureSpec),
+            resolveSize(maxOf(natural, suggestedMinimumHeight), heightMeasureSpec),
+        )
+    }
+
     override fun onDraw(canvas: Canvas) {
         val s = minOf(width - paddingLeft - paddingRight, height - paddingTop - paddingBottom).toFloat()
         if (s <= 0) return

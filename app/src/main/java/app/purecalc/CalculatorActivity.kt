@@ -246,7 +246,8 @@ class CalculatorActivity : Activity(), KeyboardListener, HistoryActions {
         return when (prefs.keyboardLayout) {
             KeyboardLayoutMode.DOUBLE -> true
             KeyboardLayoutMode.SINGLE, KeyboardLayoutMode.DRAGGABLE -> false
-            KeyboardLayoutMode.AUTOMATIC -> cfg.screenHeightDp >= 820 || (cfg.orientation == Configuration.ORIENTATION_LANDSCAPE && cfg.screenWidthDp >= 720)
+            // Two keyboards only where they leave room for the history: tall tablets, or wide landscape.
+            KeyboardLayoutMode.AUTOMATIC -> cfg.screenHeightDp >= 1000 || (cfg.orientation == Configuration.ORIENTATION_LANDSCAPE && cfg.screenWidthDp >= 900)
         }
     }
 

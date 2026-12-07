@@ -71,11 +71,11 @@ data class Palette(
             )
         }
 
-        /** Black or white, whichever reads better on [c] (WCAG relative luminance). */
+        /** White on the accent unless it fails WCAG's 3:1 for large text (e.g. yellow), then black. */
         fun onColour(c: Int): Int {
             fun lin(v: Int): Double { val s = v / 255.0; return if (s <= 0.03928) s / 12.92 else Math.pow((s + 0.055) / 1.055, 2.4) }
             val l = 0.2126 * lin(Color.red(c)) + 0.7152 * lin(Color.green(c)) + 0.0722 * lin(Color.blue(c))
-            return if ((l + 0.05) / 0.05 > 1.05 / (l + 0.05)) Color.BLACK else Color.WHITE
+            return if (1.05 / (l + 0.05) >= 3.0) Color.WHITE else Color.BLACK
         }
     }
 }

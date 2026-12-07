@@ -56,7 +56,8 @@ class RowPlacement(val row: Row, val xs: FloatArray, val top: Float, val bottom:
  */
 class MathRenderer(private val style: MathStyle, var baseSize: Float, var editing: Boolean) {
 
-    private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG)
+    // cv05: Inter's lowercase l with a tail, so "ln" can't be read as "In".
+    private val textPaint = Paint(Paint.ANTI_ALIAS_FLAG or Paint.SUBPIXEL_TEXT_FLAG).apply { fontFeatureSettings = "'cv05'" }
     private val strokePaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {
         style = Paint.Style.STROKE
         strokeCap = Paint.Cap.ROUND
@@ -157,7 +158,7 @@ class MathRenderer(private val style: MathStyle, var baseSize: Float, var editin
     /** A dotted-outline square standing in for an empty slot. */
     inner class PlaceholderBox(level: Int) : Box() {
         private val size = sizeOf(level)
-        init { w = size * 0.62f; asc = size * 0.74f; desc = size * 0.06f }
+        init { w = size * 0.56f; asc = size * 0.66f; desc = 0f }
         override fun draw(c: Canvas, x: Float, y: Float) {
             strokePaint.color = style.placeholderColor
             strokePaint.strokeWidth = max(1f, size * 0.05f)
@@ -286,6 +287,10 @@ class MathRenderer(private val style: MathStyle, var baseSize: Float, var editin
                     items += close
                 }
                 a is Power -> items += powerBox(a, items.lastOrNull(), level)
+                // A sign at the start, or after an operator or "(", is unary: no operator spacing.
+                a is Op && (a.kind == OpKind.MINUS || a.kind == OpKind.PLUS) &&
+                    (k == 0 || atoms[k - 1] is Op || atoms[k - 1] == Sym("(")) ->
+                    items += TextBox(a.kind.display, level, padR = 0.04f)
                 else -> items += atomBox(a, level)
             }
             groups[k]?.let { items += TextBox(it, level, tone = Tone.TEXT) }

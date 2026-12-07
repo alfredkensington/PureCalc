@@ -88,7 +88,7 @@ fun Activity.applyWindowColours(p: Palette) {
     window.navigationBarColor = p.keyboardBackground
     if (Build.VERSION.SDK_INT >= 30) {
         val light = WindowInsetsController.APPEARANCE_LIGHT_STATUS_BARS or WindowInsetsController.APPEARANCE_LIGHT_NAVIGATION_BARS
-        window.insetsController?.setSystemBarsAppearance(if (p.dark) 0 else light, light)
+        window.decorView.windowInsetsController?.setSystemBarsAppearance(if (p.dark) 0 else light, light)
     } else {
         @Suppress("DEPRECATION")
         window.decorView.systemUiVisibility = if (p.dark) 0 else

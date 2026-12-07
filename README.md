@@ -2,6 +2,13 @@
 
 An Android calculator for exact and symbolic maths. You type expressions the way you would write them: real fractions, roots, powers, sums, products, integrals, derivatives and matrices. Results come in exact form (`2√2`, `1/3`, `π/4`) and as decimals, and you can switch between the two.
 
+<p>
+  <img src="docs/screenshots/calculator-light.png" width="24%" alt="Calculator, light">
+  <img src="docs/screenshots/calculator-dark.png" width="24%" alt="Calculator, dark">
+  <img src="docs/screenshots/keyboard-advanced.png" width="24%" alt="Advanced keyboard">
+  <img src="docs/screenshots/settings.png" width="24%" alt="Settings">
+</p>
+
 ## Features
 
 - **Two-dimensional editor**: a cursor moves through fractions, exponents, limits and matrix cells. Tap to place it, or swipe across the keyboard.
@@ -49,6 +56,8 @@ The app needs an Android SDK with `platforms;android-35` and `build-tools;35.0.0
 ```bash
 ./gradlew :app:assembleDebug
 ```
+
+`./gradlew :app:testDebugUnitTest` renders the main screens with Robolectric's native graphics and writes PNGs to `app/build/screenshots/`; the images above come from it.
 
 ## Algebrite patches
 

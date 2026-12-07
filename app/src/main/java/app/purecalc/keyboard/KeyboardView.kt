@@ -217,9 +217,12 @@ class KeyboardView(
                 setTextColor(fg)
                 isSingleLine = true
                 typeface = if (k.kind == Kind.DIGIT) Fonts.regular(c) else Fonts.medium(c)
+                fontFeatureSettings = "'cv05'"
                 textSize = scale * when {
                     k.kind == Kind.DIGIT -> 25f
                     k.kind == Kind.ACCENT -> 15f
+                    // Word labels (sin, asinh, mod, det...) share one size so rows look even.
+                    (k.label?.length ?: 0) >= 2 && k.label!!.all { it.isLetter() } -> 18f
                     (k.label?.length ?: 0) >= 4 -> 16f
                     small -> 20f
                     else -> 21f

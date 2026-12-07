@@ -10,6 +10,11 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories {
         google()
+        // Robolectric's runtime jars are ~200 MB each; fetch them from Google's mirror of Maven
+        // Central, which copes better with large downloads than repo.maven.apache.org.
+        maven("https://maven-central.storage-download.googleapis.com/maven2/") {
+            content { includeGroup("org.robolectric") }
+        }
         mavenCentral()
     }
 }
