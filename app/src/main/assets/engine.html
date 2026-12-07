@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<script src="algebrite.js"></script>
+<script>
+  // Called by AlgebriteEngine.kt through evaluateJavascript(). Always returns a string;
+  // engine exceptions come back as "Stop: message", the same shape Algebrite uses itself.
+  function pcRun(cmd) {
+    try {
+      return String(window.Algebrite.run(cmd));
+    } catch (e) {
+      return 'Stop: ' + (e && e.message ? e.message : String(e));
+    }
+  }
+</script>
+</head>
+<body></body>
+</html>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- radical sign -->
+    <path
+        android:pathData="M30,56 L36,52 L44,72 L56,36 L80,36"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:fillColor="#00000000" />
+    <!-- fraction bar with numerator and denominator dots -->
+    <path android:pathData="M58,56 L78,56" android:strokeColor="#FF4DA3FF" android:strokeWidth="4.5" android:strokeLineCap="round" android:fillColor="#00000000" />
+    <path android:pathData="M68,47 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" android:fillColor="#FF4DA3FF" />
+    <path android:pathData="M68,65 m-3.6,0 a3.6,3.6 0 1,0 7.2,0 a3.6,3.6 0 1,0 -7.2,0" android:fillColor="#FF4DA3FF" />
+</vector>

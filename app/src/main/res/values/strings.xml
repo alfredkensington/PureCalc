@@ -1,0 +1,192 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PureCalc</string>
+
+    <!-- Keyboard -->
+    <string name="enter">ENTER</string>
+    <string name="cancel">CANCEL</string>
+    <string name="more">more</string>
+    <string name="radians">radians</string>
+    <string name="degrees">degrees</string>
+    <string name="tab_numbers">1 2 3</string>
+    <string name="tab_operators">( ) √ ^</string>
+    <string name="tab_trig">sin</string>
+    <string name="tab_advanced">Σ ∫ i</string>
+    <string name="tab_variables">a b c</string>
+    <string name="backspace">Delete</string>
+    <string name="input_cleared">Input cleared</string>
+
+    <!-- Results -->
+    <string name="exact">exact</string>
+    <string name="decimal">decimal</string>
+    <string name="error_invalid_input">Invalid input</string>
+    <string name="error_division_by_zero">Undefined: division by zero</string>
+    <string name="error_factorial">Factorial of a non-natural number</string>
+    <string name="error_out_of_range">Value out of range</string>
+    <string name="error_matrix_product">These matrices can\'t be multiplied: incompatible sizes</string>
+    <string name="error_determinant">Undefined: determinant of a non-square matrix</string>
+    <string name="error_matrix_inverse">This matrix can\'t be inverted</string>
+    <string name="error_mod">Undefined: mod of non-integers</string>
+    <string name="error_only_user_variables">Only user variables can be set or unset</string>
+    <string name="error_cancelled">Calculation cancelled</string>
+    <string name="error_unknown">Cannot compute</string>
+    <string name="variable_set">%1$s set</string>
+    <string name="variable_unset">%1$s unset</string>
+
+    <!-- History -->
+    <string name="removed_from_history">Removed from history</string>
+    <string name="history_cleared">History cleared</string>
+    <string name="undo">Undo</string>
+    <string name="paste_to_input">Paste to input</string>
+    <string name="copy_result">Copy result</string>
+    <string name="copied">Copied</string>
+    <string name="delete">Delete</string>
+    <string name="clear_history">Clear history</string>
+    <string name="empty_history_hint">Your calculations appear here.</string>
+
+    <!-- ANS dialog -->
+    <string name="ans_dialog_title">Use the last result?</string>
+    <string name="ans_dialog_text">Pressing an operator such as + or ÷ at the start of a new calculation inserts the previous result (ANS), as on a desk calculator. You can change this in Settings.</string>
+    <string name="keep_it">Keep it</string>
+    <string name="turn_off">Turn off</string>
+    <string name="swipe_hint_title">Swipe to move the cursor</string>
+    <string name="swipe_hint_text">Instead of tapping the input, swipe across the keyboard in the direction you want the cursor to move.</string>
+    <string name="ok">OK</string>
+
+    <!-- More section -->
+    <string name="settings">Settings</string>
+    <string name="about">About</string>
+    <string name="report_problem">Report a problem</string>
+    <string name="variables_title">Variables and constants</string>
+
+    <!-- Settings -->
+    <string name="pref_numbers">Numbers</string>
+    <string name="pref_number_format">Number format</string>
+    <string name="pref_mod_positive">Modulo always positive</string>
+    <string name="pref_mod_positive_on">e.g. −4 mod 3 = 2</string>
+    <string name="pref_mod_positive_off">e.g. −4 mod 3 = −1</string>
+    <string name="pref_exact_first">Show the exact result first</string>
+    <string name="pref_exact_first_on">e.g. 2 ÷ 6 = 1/3</string>
+    <string name="pref_exact_first_off">e.g. 2 ÷ 6 = 0.333333333333</string>
+    <string name="pref_navigation">Navigation</string>
+    <string name="pref_auto_ans">Insert ANS automatically</string>
+    <string name="pref_auto_ans_on">Pressing e.g. + on an empty input inserts ANS first</string>
+    <string name="pref_auto_ans_off">ANS is inserted only by its key or by long-pressing an operator</string>
+    <string name="pref_return_to_numbers">Return to numbers after a key</string>
+    <string name="pref_return_to_numbers_on">After a key on another section, the keyboard goes back to 1 2 3</string>
+    <string name="pref_return_to_numbers_off">The keyboard stays on the section you chose</string>
+    <string name="pref_keyboard_layout">Keyboard layout</string>
+    <string name="pref_keyboard_automatic">Automatic</string>
+    <string name="pref_keyboard_double">Double keyboard</string>
+    <string name="pref_keyboard_single">Single keyboard</string>
+    <string name="pref_keyboard_draggable">Draggable keyboard</string>
+    <string name="pref_variables">Customise variables and constants</string>
+    <string name="pref_variables_summary">Choose which variables and constants appear on the keyboard</string>
+    <string name="pref_look">Look and feel</string>
+    <string name="pref_colour_mode">Appearance</string>
+    <string name="pref_colour_system">System</string>
+    <string name="pref_colour_light">Light</string>
+    <string name="pref_colour_dark">Dark</string>
+    <string name="pref_colour_amoled">Black (AMOLED)</string>
+    <string name="pref_accent">Accent colour</string>
+    <string name="pref_keyboard_size">Keyboard size</string>
+    <string name="pref_size_small">Small</string>
+    <string name="pref_size_default">Default</string>
+    <string name="pref_size_large">Large</string>
+    <string name="pref_animations">Animations</string>
+    <string name="pref_animations_on">Animations are on</string>
+    <string name="pref_animations_off">Most animations are off, which saves a little battery</string>
+    <string name="pref_haptics">Haptic feedback</string>
+    <string name="pref_haptics_off">Off</string>
+    <string name="pref_haptics_limited">Limited</string>
+    <string name="pref_haptics_everywhere">Everywhere</string>
+    <string name="pref_reset">Reset PureCalc</string>
+    <string name="pref_reset_summary">Clear history, variables and settings</string>
+    <string name="pref_reset_confirm">Reset everything? This can\'t be undone.</string>
+    <string name="reset">Reset</string>
+
+    <!-- Variables screen -->
+    <string name="var_hint">Tap a variable for details. Long-press and drag one onto a keyboard slot to place it.</string>
+    <string name="var_keyboard_slots">On the keyboard</string>
+    <string name="var_cat_user">User variables</string>
+    <string name="var_cat_universal">Universal constants</string>
+    <string name="var_cat_electromagnetic">Electromagnetic constants</string>
+    <string name="var_cat_chemical">Atomic and chemical constants</string>
+    <string name="var_cat_mathematical">Mathematical constants</string>
+    <string name="var_cat_operations">Operations</string>
+    <string name="var_value">Value</string>
+    <string name="var_not_set">Not set</string>
+    <string name="var_unset">Unset</string>
+    <string name="var_set_hint">Set it with := on the keyboard, e.g. a := 2</string>
+    <string name="var_add_to_keyboard">Add to keyboard</string>
+    <string name="var_choose_slot">Replace which key?</string>
+    <string name="op_assign">Assign (:=)</string>
+    <string name="op_unset">Unset variable</string>
+
+    <!-- Intro -->
+    <string name="intro_welcome">Welcome to PureCalc</string>
+    <string name="intro_welcome_text">A calculator for real mathematics: exact fractions and roots, matrices, sums, integrals and derivatives, with results typeset as you would write them.</string>
+    <string name="intro_purpose_title">What will you mainly use it for?</string>
+    <string name="purpose_everyday">Everyday use</string>
+    <string name="purpose_everyday_text">Starts off like an ordinary calculator.</string>
+    <string name="purpose_science">Natural sciences</string>
+    <string name="purpose_science_text">Puts physical constants on the keyboard.</string>
+    <string name="purpose_maths">Pure mathematics</string>
+    <string name="purpose_maths_text">Shows exact results first rather than rounded ones.</string>
+    <string name="intro_liability_title">One more thing</string>
+    <string name="intro_liability_text">PureCalc is built and tested with care, but no software is free of errors. Check results that matter. PureCalc is provided as is, without warranty of any kind, and its authors are not liable for any loss arising from its results.</string>
+    <string name="intro_agree">I understand</string>
+    <string name="next">Next</string>
+    <string name="back">Back</string>
+
+    <!-- About -->
+    <string name="about_version">Version %1$s</string>
+    <string name="about_text">PureCalc is a free, open-source calculator for exact and symbolic mathematics. It has no adverts, no tracking and no network access.</string>
+    <string name="about_engine">Maths engine</string>
+    <string name="about_engine_text">Symbolic calculations are done by Algebrite 1.4.0 (MIT licence, © Davide Della Casa), running offline on your device, with two small patches so that matrix and scalar products behave as expected.</string>
+    <string name="about_constants">Physical constants</string>
+    <string name="about_constants_text">Constants use the CODATA 2018 recommended values.</string>
+    <string name="about_licences">Open-source licences</string>
+    <string name="changelog">What\'s new</string>
+    <string name="changelog_text">1.0 - First release.</string>
+
+    <!-- Crash recovery -->
+    <string name="crash_title">PureCalc stopped unexpectedly</string>
+    <string name="crash_text">Sorry about that. If it keeps happening at start-up, resetting PureCalc usually fixes it. Resetting clears your history, variables and settings.</string>
+    <string name="crash_continue">Try again</string>
+    <string name="crash_reset">Reset and start</string>
+    <string name="crash_details">Technical details</string>
+
+    <!-- Constant names (ids match VariableCatalog) -->
+    <string name="var_speed_of_light">Speed of light in vacuum</string>
+    <string name="var_permeability_vacuum">Vacuum magnetic permeability</string>
+    <string name="var_permittivity_vacuum">Vacuum electric permittivity</string>
+    <string name="var_gravitation_const">Newtonian constant of gravitation</string>
+    <string name="var_planck_constant">Planck constant</string>
+    <string name="var_electron_charge">Elementary charge</string>
+    <string name="var_fine_structure_const">Fine-structure constant</string>
+    <string name="var_boltzmann_const">Boltzmann constant</string>
+    <string name="var_gravitational_acceleration">Standard acceleration of gravity</string>
+    <string name="var_impedance_vacuum">Characteristic impedance of vacuum</string>
+    <string name="var_magnetic_flux_quantum">Magnetic flux quantum</string>
+    <string name="var_josephson_const">Josephson constant</string>
+    <string name="var_von_klitzing_const">von Klitzing constant</string>
+    <string name="var_conductance_quantum">Conductance quantum</string>
+    <string name="var_stefan_boltzmann_const">Stefan-Boltzmann constant</string>
+    <string name="var_rydberg_const">Rydberg constant</string>
+    <string name="var_hartree_energy">Hartree energy</string>
+    <string name="var_bohr_magneton">Bohr magneton</string>
+    <string name="var_electron_magnetic_moment">Electron magnetic moment</string>
+    <string name="var_avogadro_const">Avogadro constant</string>
+    <string name="var_atomic_mass_const">Atomic mass constant</string>
+    <string name="var_faraday_const">Faraday constant</string>
+    <string name="var_molar_gas_constant">Molar gas constant</string>
+    <string name="var_mass_electron">Electron mass</string>
+    <string name="var_mass_proton">Proton mass</string>
+    <string name="var_mass_neutron">Neutron mass</string>
+    <string name="var_percent_var">Per cent (÷ 100)</string>
+    <string name="var_pi_var">Pi</string>
+    <string name="var_e_var">Euler\'s number</string>
+    <string name="var_euler_mascheroni_const">Euler-Mascheroni constant</string>
+    <string name="var_user">User variable %1$s</string>
+</resources>
