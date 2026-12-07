@@ -1,0 +1,8 @@
+{
+  "name": "purecalc-engine-tests",
+  "private": true,
+  "description": "Checks the Algebrite expressions PureCalc generates against the real Algebrite engine.",
+  "devDependencies": {
+    "algebrite": "1.4.0"
+  }
+}
