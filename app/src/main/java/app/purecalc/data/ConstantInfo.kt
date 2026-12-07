@@ -1,0 +1,67 @@
+package app.purecalc.data
+
+import app.purecalc.R
+
+/** Display names and SI units for the catalogue's constants (names are string resources). */
+object ConstantInfo {
+    val names: Map<String, Int> = mapOf(
+        "speed_of_light" to R.string.var_speed_of_light,
+        "permeability_vacuum" to R.string.var_permeability_vacuum,
+        "permittivity_vacuum" to R.string.var_permittivity_vacuum,
+        "gravitation_const" to R.string.var_gravitation_const,
+        "planck_constant" to R.string.var_planck_constant,
+        "electron_charge" to R.string.var_electron_charge,
+        "fine_structure_const" to R.string.var_fine_structure_const,
+        "boltzmann_const" to R.string.var_boltzmann_const,
+        "gravitational_acceleration" to R.string.var_gravitational_acceleration,
+        "impedance_vacuum" to R.string.var_impedance_vacuum,
+        "magnetic_flux_quantum" to R.string.var_magnetic_flux_quantum,
+        "josephson_const" to R.string.var_josephson_const,
+        "von_klitzing_const" to R.string.var_von_klitzing_const,
+        "conductance_quantum" to R.string.var_conductance_quantum,
+        "stefan_boltzmann_const" to R.string.var_stefan_boltzmann_const,
+        "rydberg_const" to R.string.var_rydberg_const,
+        "hartree_energy" to R.string.var_hartree_energy,
+        "bohr_magneton" to R.string.var_bohr_magneton,
+        "electron_magnetic_moment" to R.string.var_electron_magnetic_moment,
+        "avogadro_const" to R.string.var_avogadro_const,
+        "atomic_mass_const" to R.string.var_atomic_mass_const,
+        "faraday_const" to R.string.var_faraday_const,
+        "molar_gas_constant" to R.string.var_molar_gas_constant,
+        "mass_electron" to R.string.var_mass_electron,
+        "mass_proton" to R.string.var_mass_proton,
+        "mass_neutron" to R.string.var_mass_neutron,
+        "percent_var" to R.string.var_percent_var,
+        "pi_var" to R.string.var_pi_var,
+        "e_var" to R.string.var_e_var,
+        "euler_mascheroni_const" to R.string.var_euler_mascheroni_const,
+    )
+
+    val units: Map<String, String> = mapOf(
+        "speed_of_light" to "m s⁻¹",
+        "permeability_vacuum" to "N A⁻²",
+        "permittivity_vacuum" to "F m⁻¹",
+        "gravitation_const" to "m³ kg⁻¹ s⁻²",
+        "planck_constant" to "J s",
+        "electron_charge" to "C",
+        "boltzmann_const" to "J K⁻¹",
+        "gravitational_acceleration" to "m s⁻²",
+        "impedance_vacuum" to "Ω",
+        "magnetic_flux_quantum" to "Wb",
+        "josephson_const" to "Hz V⁻¹",
+        "von_klitzing_const" to "Ω",
+        "conductance_quantum" to "S",
+        "stefan_boltzmann_const" to "W m⁻² K⁻⁴",
+        "rydberg_const" to "m⁻¹",
+        "hartree_energy" to "J",
+        "bohr_magneton" to "J T⁻¹",
+        "electron_magnetic_moment" to "J T⁻¹",
+        "avogadro_const" to "mol⁻¹",
+        "atomic_mass_const" to "kg",
+        "faraday_const" to "C mol⁻¹",
+        "molar_gas_constant" to "J mol⁻¹ K⁻¹",
+        "mass_electron" to "kg",
+        "mass_proton" to "kg",
+        "mass_neutron" to "kg",
+    )
+}
